@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BLACKLINE — Luxury Automotive Detailing</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#090909">
+<!-- SEO -->
+
+<meta name="description"
+      content="BLACKLINE — nowoczesna strona demonstracyjna studia detailingu samochodowego. Interaktywny konfigurator, galeria oraz system rezerwacji.">
+
+<meta name="author" content="CHACK.DEV">
+
+<!-- OPEN GRAPH -->
+
+<meta property="og:type" content="website">
+
+<meta property="og:locale" content="pl_PL">
+
+<meta property="og:site_name" content="BLACKLINE">
+
+<meta property="og:title"
+      content="BLACKLINE — Luxury Automotive Detailing">
+
+<meta property="og:description"
+      content="Perfekcja. Bez kompromisów. Odkryj interaktywny konfigurator detailingu i nowoczesny system rezerwacji. Projekt demonstracyjny CHACK.DEV.">
+
+<meta property="og:url"
+      content="https://chack-newbie.github.io/blackline-detailing/">
+
+<meta property="og:image"
+      content="https://chack-newbie.github.io/blackline-detailing/images/preview.png">
+
+<meta property="og:image:alt"
+      content="Podgląd strony BLACKLINE">
+
+<!-- TWITTER / X -->
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title"
+      content="BLACKLINE — Luxury Automotive Detailing">
+
+<meta name="twitter:description"
+      content="Perfekcja. Bez kompromisów. Projekt CHACK.DEV.">
+
+<meta name="twitter:image"
+      content="https://chack-newbie.github.io/blackline-detailing/images/preview.png">
+</head>
+<body>
+<div class="intro" aria-hidden="true">
+
+    <div class="intro-logo">
+        BLACK<span>LINE</span>
+    </div>
+
+    <div class="intro-pasek">
+        <div class="intro-progress"></div>
+    </div>
+
+</div>
+   
+    <header class="header">
+
+        <a href="#start" class="logo">
+            BLACK<span>LINE</span>
+        </a>
+
+        <button class="menu-przycisk" id="menuPrzycisk"
+                aria-expanded="false" aria-controls="menu">
+
+            <span>MENU</span>
+            <i data-lucide="menu"></i>
+
+        </button>
+
+    </header>
+
+    
+
+    <nav class="fullscreen-menu" id="menu" inert>
+
+        <div class="menu-linki">
+            <a href="#start">Start</a>
+            <a href="#uslugi">Usługi</a>
+            <a href="#realizacje">Realizacje</a>
+            <a href="#onas">O nas</a>
+            <a href="#kontakt">Kontakt</a>
+            <a href="#konfigurator">Konfigurator</a>
+        </div>
+
+        <div class="menu-stopka">
+            BLACKLINE — Automotive Detailing
+        </div>
+
+    </nav>
+
+   
+
+    <section class="hero" id="start">
+
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="videos/hero.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="hero-etykieta">
+                PREMIUM AUTOMOTIVE DETAILING
+            </p>
+
+            <h1>
+                Perfekcja.<br>
+                <span>Bez kompromisów.</span>
+            </h1>
+
+            <p class="hero-opis">
+                Profesjonalna pielęgnacja samochodów.
+                Precyzja widoczna w każdym detalu.
+            </p>
+
+            <a href="#uslugi" class="hero-przycisk">
+                Odkryj nasze usługi
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+        </div>
+
+        <a href="#uslugi" class="scroll-down"
+           aria-label="Przewiń do usług">
+            <i data-lucide="arrow-down"></i>
+        </a>
+
+    </section>
+<section class="uslugi" id="uslugi">
+
+    <div class="sekcja-naglowek">
+        <h2>Sztuka <span>detailingu.</span></h2>
+        <p>Profesjonalna pielęgnacja. Wyjątkowe rezultaty.</p>
+    </div>
+
+    <div class="panele">
+
+        <article class="panel aktywny">
+            <img src="images/polerowanie.jpg"
+                 alt="Profesjonalna korekta lakieru">
+
+            <div class="panel-content">
+                <h3>Korekta lakieru</h3>
+
+                <div class="panel-szczegoly">
+                    <p>Usuwanie drobnych rys i przywracanie głębi koloru.</p>
+                    <strong>Od 499 zł</strong>
+                </div>
+            </div>
+        </article>
+
+        <article class="panel">
+            <img src="images/ceramika.jpg"
+                 alt="Nakładanie powłoki ceramicznej">
+
+            <div class="panel-content">
+                <h3>Powłoka ceramiczna</h3>
+
+                <div class="panel-szczegoly">
+                    <p>Długotrwała ochrona lakieru i wyjątkowy połysk.</p>
+                    <strong>Od 999 zł</strong>
+                </div>
+            </div>
+        </article>
+
+        <article class="panel">
+            <img src="images/wnetrze.jpg"
+                 alt="Detailing wnętrza samochodu">
+
+            <div class="panel-content">
+                <h3>Detailing wnętrza</h3>
+
+                <div class="panel-szczegoly">
+                    <p>Kompleksowe czyszczenie i pielęgnacja wnętrza.</p>
+                    <strong>Od 249 zł</strong>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+<section class="porownanie-sekcja" id="porownanie">
+
+    <div class="sekcja-naglowek">
+        <h2>Zobacz <span>różnicę.</span></h2>
+        <p>Przesuń suwak i odkryj efekt korekty lakieru.</p>
+    </div>
+
+    <div class="porownanie" id="porownanieObraz">
+
+        <div class="obraz-po"></div>
+        <div class="obraz-przed"></div>
+
+        <span class="etykieta-przed">PRZED</span>
+        <span class="etykieta-po">PO</span>
+
+        <div class="linia-porownania">
+            <div class="uchwyt">
+                <i data-lucide="chevrons-left-right"></i>
+            </div>
+        </div>
+
+        <input type="range"
+               id="suwakPorownania"
+               min="0"
+               max="100"
+               value="50"
+               aria-label="Porównanie lakieru przed i po korekcie">
+
+    </div>
+
+    <p class="porownanie-info">Wizualizacja demonstracyjna</p>
+
+</section>
+<section class="realizacje" id="realizacje">
+
+    <div class="sekcja-naglowek">
+        <h2>Perfekcja w <span>każdym detalu.</span></h2>
+        <p>Precyzja, estetyka i dbałość o każdy element.</p>
+    </div>
+
+    <div class="galeria-grid">
+
+        <button class="galeria-item duzy" type="button">
+            <img src="images/realizacja1.jpg" 
+            alt="Samochód w galerii"
+            loading="lazy"
+            decoding="async">
+            <div class="galeria-overlay">
+                <i data-lucide="maximize-2"></i>
+            </div>
+        </button>
+
+        <button class="galeria-item" type="button">
+            <img src="images/realizacja2.jpg" 
+            alt="Detailing wnętrza"
+            loading="lazy"
+            decoding="async">
+            <div class="galeria-overlay">
+                <i data-lucide="maximize-2"></i>
+            </div>
+        </button>
+
+        <button class="galeria-item" type="button">
+            <img src="images/realizacja3.jpg" 
+            alt="Pielęgnacja felg"
+            loading="lazy"
+            decoding="async">
+            <div class="galeria-overlay">
+                <i data-lucide="maximize-2"></i>
+            </div>
+        </button>
+
+        <button class="galeria-item" type="button">
+            <img src="images/realizacja4.jpg" 
+            alt="Polerowanie lakieru"
+            loading="lazy"
+            decoding="async">
+            <div class="galeria-overlay">
+                <i data-lucide="maximize-2"></i>
+            </div>
+        </button>
+
+        <button class="galeria-item szeroki" type="button">
+            <img src="images/realizacja5.jpg" 
+            alt="Samochód w galerii"
+            loading="lazy"
+            decoding="async">
+            <div class="galeria-overlay">
+                <i data-lucide="maximize-2"></i>
+            </div>
+        </button>
+
+    </div>
+
+    <p class="galeria-info">Galeria demonstracyjna</p>
+
+</section>
+<section class="konfigurator" id="konfigurator">
+
+    <div class="sekcja-naglowek">
+        <h2>Twój samochód.<br>
+            <span>Twoja konfiguracja.</span>
+        </h2>
+        <p>Dopasuj detailing do swoich potrzeb.</p>
+    </div>
+
+    <div class="konfigurator-grid">
+
+        <div class="konfigurator-opcje">
+
+            <h3>Typ nadwozia</h3>
+
+            <div class="nadwozia">
+
+                <button class="nadwozie aktywne"
+                        data-mnoznik="1"
+                        data-nazwa="Kompakt"
+                        aria-pressed="true">
+
+                    <i data-lucide="car-front"></i>
+                    <span>Kompakt</span>
+
+                </button>
+
+                <button class="nadwozie"
+                        data-mnoznik="1.15"
+                        data-nazwa="Sedan / Kombi"
+                        aria-pressed="false">
+
+                    <i data-lucide="car"></i>
+                    <span>Sedan / Kombi</span>
+
+                </button>
+
+                <button class="nadwozie"
+                        data-mnoznik="1.3"
+                        data-nazwa="SUV"
+                        aria-pressed="false">
+
+                    <i data-lucide="truck"></i>
+                    <span>SUV</span>
+
+                </button>
+
+            </div>
+
+            <h3>Pakiet pielęgnacji</h3>
+
+            <div class="pakiety">
+
+                <button class="pakiet"
+                        data-cena="499"
+                        data-nazwa="Korekta lakieru"
+                        aria-pressed="false">
+
+                    <div class="pakiet-gora">
+                        <i data-lucide="sparkles"></i>
+                        <span class="pakiet-znak">+</span>
+                    </div>
+
+                    <h4>Korekta lakieru</h4>
+                    <p class="pakiet-cena">499 zł</p>
+
+                </button>
+
+                <button class="pakiet"
+                        data-cena="999"
+                        data-nazwa="Powłoka ceramiczna"
+                        aria-pressed="false">
+
+                    <div class="pakiet-gora">
+                        <i data-lucide="shield-check"></i>
+                        <span class="pakiet-znak">+</span>
+                    </div>
+
+                    <h4>Powłoka ceramiczna</h4>
+                    <p class="pakiet-cena">999 zł</p>
+
+                </button>
+
+                <button class="pakiet"
+                        data-cena="249"
+                        data-nazwa="Detailing wnętrza"
+                        aria-pressed="false">
+
+                    <div class="pakiet-gora">
+                        <i data-lucide="armchair"></i>
+                        <span class="pakiet-znak">+</span>
+                    </div>
+
+                    <h4>Detailing wnętrza</h4>
+                    <p class="pakiet-cena">249 zł</p>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Podsumowanie -->
+
+        <aside class="konfigurator-podsumowanie">
+
+            <h3>Twoja konfiguracja</h3>
+
+            <p class="podsumowanie-etykieta">Samochód</p>
+            <h4 id="wybraneNadwozie">Kompakt</h4>
+
+            <div id="wybranePakiety"></div>
+
+            <div class="konfigurator-cena">
+
+                <p>Szacunkowy koszt detailingu</p>
+
+                <h2>
+                    <span id="cenaKoncowa" aria-live="polite">0</span> zł
+                </h2>
+
+            </div>
+
+            <button id="rezerwujDetailing" disabled>
+                Przejdź do rezerwacji
+                <i data-lucide="arrow-up-right"></i>
+            </button>
+
+            <button id="resetKonfiguratora">
+                Wyczyść konfigurację
+            </button>
+
+        </aside>
+
+    </div>
+<section class="onas" id="onas">
+
+    <div class="onas-grid">
+
+        <div class="onas-zdjecie">
+            <img src="images/studio.jpg"
+                 alt="Praca przy samochodzie w studiu detailingowym"
+                 loading="lazy"
+                 decoding="async">
+
+            <div class="onas-znak">BLACK<span>LINE</span></div>
+
+            <small class="onas-podpis">
+                Zdjęcie ilustracyjne
+            </small>
+        </div>
+
+        <div class="onas-tresc">
+
+            <span class="onas-etykieta">O BLACKLINE</span>
+
+            <h2>
+                Więcej niż detailing.
+                <span>Pasja do perfekcji.</span>
+            </h2>
+
+            <p>
+                Każdy samochód zasługuje na indywidualne
+                podejście i dbałość o najmniejsze detale.
+                BLACKLINE to koncepcja studia łączącego
+                precyzję, estetykę i motoryzacyjną pasję.
+            </p>
+
+            <div class="onas-zalety">
+
+                <div>
+                    <i data-lucide="check-circle"></i>
+                    Indywidualne podejście
+                </div>
+
+                <div>
+                    <i data-lucide="check-circle"></i>
+                    Precyzja wykonania
+                </div>
+
+                <div>
+                    <i data-lucide="check-circle"></i>
+                    Dbałość o każdy detal
+                </div>
+
+            </div>
+
+            <a href="#konfigurator" class="onas-przycisk">
+                Skonfiguruj swój detailing
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+    <footer class="blackline-footer">
+
+    <div class="footer-top">
+
+        <div class="footer-cta">
+
+            <h2>Zadbaj o każdy detal.</h2>
+
+            <p>Odkryj możliwości detailingu.</p>
+
+            <a href="#konfigurator">
+                Skonfiguruj detailing
+                <i data-lucide="arrow-up-right"></i>
+            </a>
+
+        </div>
+
+        <a href="#start" class="footer-powrot"
+           aria-label="Wróć na górę strony">
+
+            <div class="footer-strzalka">
+                <i data-lucide="arrow-up"></i>
+            </div>
+
+            <span>Na górę</span>
+
+        </a>
+
+    </div>
+
+    <div class="footer-brand">
+        BLACK<span>LINE</span>
+    </div>
+
+    <div class="footer-bottom">
+
+        <div>
+            © 2026 BLACKLINE
+            <small>Projekt demonstracyjny</small>
+        </div>
+
+        <div class="footer-autor">
+            <small>Design & Development</small>
+            <strong>CHACK.DEV</strong>
+        </div>
+
+    </div>
+
+</footer>
+<dialog class="booking-modal" id="bookingModal"
+        aria-label="Rezerwacja wizyty">
+
+    <button class="booking-zamknij" id="zamknijBooking"
+            type="button" aria-label="Zamknij rezerwację">
+        <i data-lucide="x"></i>
+    </button>    
+<section class="rezerwacja" id="kontakt">
+
+    <div class="sekcja-naglowek">
+        <h2>Zarezerwuj <span>wizytę.</span></h2>
+        <p>Wybierz dogodny termin i skonfiguruj swoją wizytę.</p>
+    </div>
+
+    <div class="booking">
+
+        <!-- Pasek postępu -->
+
+        <div class="booking-postep">
+
+            <div class="booking-etap aktywny">
+                <span>01</span>
+                Termin
+            </div>
+
+            <div class="booking-etap">
+                <span>02</span>
+                Kontakt
+            </div>
+
+            <div class="booking-etap">
+                <span>03</span>
+                Podsumowanie
+            </div>
+
+        </div>
+
+        <!-- Krok 1 -->
+
+        <div class="booking-krok" id="krok1">
+
+            <h3>Wybierz swój termin.</h3>
+
+            <div class="booking-miesiac">
+                <span id="bookingMiesiac">Wybierz dzień</span>
+                <i data-lucide="calendar-days"></i>
+            </div>
+
+            <div class="booking-daty" id="bookingDaty"></div>
+
+            <h4>Preferowana godzina</h4>
+
+            <div class="booking-godziny" id="bookingGodziny"></div>
+
+            <p class="booking-info">
+                Przykładowe terminy demonstracyjne.
+            </p>
+
+            <div class="booking-nawigacja">
+
+                <div>
+                    <p class="booking-info">Twój wybór</p>
+                    <strong id="wybranyTermin">Wybierz termin</strong>
+                </div>
+
+                <button class="booking-dalej" type="button" disabled>
+                    Kontynuuj
+                    <i data-lucide="arrow-up-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Krok 2 -->
+
+        <div class="booking-krok" id="krok2" hidden>
+
+            <h3>Dane kontaktowe.</h3>
+
+            <div class="booking-pola">
+
+                <label>
+                    Imię
+                    <input type="text" id="bookingImie"
+                           placeholder="Przykładowe imię" required>
+                </label>
+
+                <label>
+                    Adres e-mail
+                    <input type="email" id="bookingEmail"
+                           placeholder="test@example.com" required>
+                </label>
+
+                <label>
+                    Numer telefonu
+                    <input type="tel" id="bookingTelefon"
+                           placeholder="Opcjonalnie">
+                </label>
+
+                <label>
+                    Model samochodu
+                    <input type="text" id="bookingModel"
+                           placeholder="np. BMW M4">
+                </label>
+
+            </div>
+
+            <p class="booking-info">
+                Formularz demonstracyjny – użyj fikcyjnych danych.
+            </p>
+
+            <div class="booking-nawigacja">
+
+                <button class="booking-wstecz" type="button">
+                    <i data-lucide="arrow-left"></i>
+                    Wstecz
+                </button>
+
+                <button class="booking-dalej" type="button">
+                    Kontynuuj
+                    <i data-lucide="arrow-up-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Krok 3 -->
+
+        <div class="booking-krok" id="krok3" hidden>
+
+            <h3>Podsumowanie wizyty.</h3>
+
+            <div id="bookingPodsumowanie"></div>
+
+            <div class="booking-nawigacja">
+
+                <button class="booking-wstecz" type="button">
+                    <i data-lucide="arrow-left"></i>
+                    Wstecz
+                </button>
+
+                <button class="booking-dalej" type="button"
+                        id="potwierdzRezerwacje">
+
+                    Potwierdź demo
+                    <i data-lucide="check"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</dialog>
+<dialog class="lightbox" id="lightbox"
+        aria-label="Podgląd galerii">
+
+    <button class="lightbox-zamknij" id="zamknijGalerie"
+            aria-label="Zamknij galerię">
+        <i data-lucide="x"></i>
+    </button>
+
+    <button class="lightbox-strzalka poprzednie"
+            id="poprzednieZdjecie"
+            aria-label="Poprzednie zdjęcie">
+
+        <i data-lucide="chevron-left"></i>
+
+    </button>
+
+    <img id="lightboxZdjecie" alt="" draggable="false">
+
+    <button class="lightbox-strzalka nastepne"
+            id="nastepneZdjecie"
+            aria-label="Następne zdjęcie">
+
+        <i data-lucide="chevron-right"></i>
+
+    </button>
+
+    <p class="lightbox-licznik"
+       id="licznikZdjec"
+       aria-live="polite">
+        01 / 05
+    </p>
+
+</dialog>  
+
+    <script src="https://unpkg.com/lucide@0.456.0/dist/umd/lucide.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+<script>
+    setTimeout(() => {
+
+        const ekranLadowania =
+            document.querySelector(".intro");
+
+        if (ekranLadowania) {
+            ekranLadowania.style.display = "none";
+            ekranLadowania.style.pointerEvents = "none";
+        }
+
+    }, 7000);
+</script>
+</body>
+</html>
